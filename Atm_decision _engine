@@ -1,0 +1,21 @@
+balance = float(input("Enter your balance: "))
+amount = float(input("Enter amout to withdraw."))
+
+if amount <= 0:
+    print("Invaild withdraw. Please try again!")
+
+elif amount > balance:
+    print("Insufficient balance.")
+
+elif amount % 100 != 0:
+    print("Amount must be a multiple of 100. Please try again.")
+
+else:
+    balance -= amount
+    print(f"You have successfully withdrawn {amount} and Your current balance is {balance}")
+
+
+
+    
+
+
